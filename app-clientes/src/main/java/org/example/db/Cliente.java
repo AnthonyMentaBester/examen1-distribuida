@@ -20,6 +20,5 @@ public class Cliente {
     private String email;
     @Column(name = "cliente_id")
     private Integer clienteId;
-    @OneToMany(mappedBy = "cliente", fetch = FetchType.EAGER)
-    private List<Prestamo> prestamos;
+
 }

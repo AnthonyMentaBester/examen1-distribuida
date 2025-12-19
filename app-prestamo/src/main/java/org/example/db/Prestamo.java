@@ -23,8 +23,6 @@ public class Prestamo {
     @Column(name = "cliente_id")
     private Integer clienteId;
     @ManyToOne
-    @JoinColumn(name = "cliente_id")
-    private Cliente cliente;
     @OneToMany(mappedBy = "prestamo", fetch = FetchType.EAGER)
     private List<Pago> pagos;
 }
