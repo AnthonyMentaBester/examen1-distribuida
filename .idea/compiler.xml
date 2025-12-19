@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <annotationProcessing>
+      <profile default="true" name="Default" enabled="true" />
+      <profile name="Gradle Imported" enabled="true">
+        <outputRelativeToContentRoot value="true" />
+        <processorPath useClasspath="false">
+          <entry name="$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.projectlombok/lombok/1.18.42/8365263844ebb62398e0dc33057ba10ba472d3b8/lombok-1.18.42.jar" />
+        </processorPath>
+        <module name="prog-distribuida.app-clientes.quarkus-generated-sources" />
+        <module name="prog-distribuida.app-prestamo.test" />
+        <module name="prog-distribuida.app-prestamo.quarkus-generated-sources" />
+        <module name="prog-distribuida.app-prestamo.quarkus-test-generated-sources" />
+        <module name="prog-distribuida.app-clientes.test" />
+        <module name="prog-distribuida.app-clientes.main" />
+        <module name="prog-distribuida.app-prestamo.main" />
+        <module name="prog-distribuida.app-clientes.integrationTest" />
+        <module name="prog-distribuida.app-clientes.native-test" />
+        <module name="prog-distribuida.app-clientes.quarkus-test-generated-sources" />
+        <module name="prog-distribuida.app-prestamo.integrationTest" />
+        <module name="prog-distribuida.app-prestamo.native-test" />
+      </profile>
+    </annotationProcessing>
+    <bytecodeTargetLevel target="21">
+      <module name="prog-distribuida.app-prestamoss" target="24" />
+    </bytecodeTargetLevel>
+  </component>
+  <component name="JavacSettings">
+    <option name="ADDITIONAL_OPTIONS_OVERRIDE">
+      <module name="examenfinal.app-prestamos" options="-Xlint:-processing -parameters" />
+      <module name="examenfinal.app-prestamos.integrationTest" options="-Xlint:-processing -parameters" />
+      <module name="examenfinal.app-prestamos.main" options="-Xlint:-processing -parameters" />
+      <module name="examenfinal.app-prestamos.native-test" options="-Xlint:-processing -parameters" />
+      <module name="examenfinal.app-prestamos.quarkus-generated-sources" options="-Xlint:-processing -parameters" />
+      <module name="examenfinal.app-prestamos.quarkus-test-generated-sources" options="-Xlint:-processing -parameters" />
+      <module name="examenfinal.app-prestamos.test" options="-Xlint:-processing -parameters" />
+      <module name="prog-distribuida.app-authors.integrationTest" options="-Xlint:-processing -parameters" />
+      <module name="prog-distribuida.app-authors.main" options="-Xlint:-processing -parameters" />
+      <module name="prog-distribuida.app-authors.native-test" options="-Xlint:-processing -parameters" />
+      <module name="prog-distribuida.app-authors.quarkus-generated-sources" options="-Xlint:-processing -parameters" />
+      <module name="prog-distribuida.app-authors.quarkus-test-generated-sources" options="-Xlint:-processing -parameters" />
+      <module name="prog-distribuida.app-authors.test" options="-Xlint:-processing -parameters" />
+      <module name="prog-distribuida.app-books.integrationTest" options="-Xlint:-processing -parameters" />
+      <module name="prog-distribuida.app-books.main" options="-Xlint:-processing -parameters" />
+      <module name="prog-distribuida.app-books.native-test" options="-Xlint:-processing -parameters" />
+      <module name="prog-distribuida.app-books.quarkus-generated-sources" options="-Xlint:-processing -parameters" />
+      <module name="prog-distribuida.app-books.quarkus-test-generated-sources" options="-Xlint:-processing -parameters" />
+      <module name="prog-distribuida.app-books.test" options="-Xlint:-processing -parameters" />
+      <module name="prog-distribuida.app-clientes" options="-Xlint:-processing -parameters" />
+      <module name="prog-distribuida.app-clientes.integrationTest" options="-Xlint:-processing -parameters" />
+      <module name="prog-distribuida.app-clientes.main" options="-Xlint:-processing -parameters" />
+      <module name="prog-distribuida.app-clientes.native-test" options="-Xlint:-processing -parameters" />
+      <module name="prog-distribuida.app-clientes.quarkus-generated-sources" options="-Xlint:-processing -parameters" />
+      <module name="prog-distribuida.app-clientes.quarkus-test-generated-sources" options="-Xlint:-processing -parameters" />
+      <module name="prog-distribuida.app-clientes.test" options="-Xlint:-processing -parameters" />
+      <module name="prog-distribuida.app-customers.main" options="-Xlint:-processing" />
+      <module name="prog-distribuida.app-customers.test" options="-Xlint:-processing" />
+      <module name="prog-distribuida.app-prestamo" options="-Xlint:-processing -parameters" />
+      <module name="prog-distribuida.app-prestamo.integrationTest" options="-Xlint:-processing -parameters" />
+      <module name="prog-distribuida.app-prestamo.main" options="-Xlint:-processing -parameters" />
+      <module name="prog-distribuida.app-prestamo.native-test" options="-Xlint:-processing -parameters" />
+      <module name="prog-distribuida.app-prestamo.quarkus-generated-sources" options="-Xlint:-processing -parameters" />
+      <module name="prog-distribuida.app-prestamo.quarkus-test-generated-sources" options="-Xlint:-processing -parameters" />
+      <module name="prog-distribuida.app-prestamo.test" options="-Xlint:-processing -parameters" />
+      <module name="prog-distribuida.dist-web02.main" options="-Xlint:-processing" />
+      <module name="prog-distribuida.dist-web02.test" options="-Xlint:-processing" />
+    </option>
+  </component>
+</project>
